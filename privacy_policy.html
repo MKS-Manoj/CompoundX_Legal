@@ -14,14 +14,14 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: June 3, 2026</p>
+<p class="updated">Last updated: June 13, 2026</p>
 
 <p>Compound X ("we", "our", "us") is a personal habit and commitment tracking app. We take your privacy seriously. This policy explains what data we collect, how we use it, and your rights.</p>
 
 <h2>1. Data We Collect</h2>
 <p><strong>Account information:</strong> When you sign up, we collect your email address, display name, and authentication credentials. If you sign in with Google, we receive your name, email, and profile photo from Google.</p>
 <p><strong>App data:</strong> We store your commitments (habits), daily check-in logs, weekly reviews, and profile preferences. This data is created entirely by you within the app.</p>
-<p><strong>Feedback submissions:</strong> When you submit feedback through the app's Feedback &amp; Issues feature, we collect your email address, feedback type (bug, suggestion, or general), feedback message, app version, number of commitments, number of check-in logs, and device platform. This data is stored securely in our database and used solely to improve the app.</p>
+<p><strong>Feedback submissions:</strong> When you submit feedback through the app's Feedback &amp; Issues feature, we collect your email address, feedback type (bug, suggestion, or general), feedback message, app version, number of commitments, number of check-in logs, and device platform. If you choose to attach a screenshot to your feedback, that image is uploaded and stored securely in our cloud storage. This data is stored securely in our database and used solely to improve the app.</p>
 <p><strong>Notification preferences:</strong> If you enable reminders, your chosen notification times are stored locally on your device using standard Android storage. We do not transmit reminder settings to any server.</p>
 <p><strong>Device data:</strong> We do not collect device identifiers, IP addresses, location data, or analytics/telemetry data.</p>
 
@@ -40,6 +40,7 @@
 <ul>
   <li><strong>POST_NOTIFICATIONS</strong> (Android 13+) — required to deliver the daily and weekly reminders you configure. You can disable this at any time in your device's Settings &gt; Apps &gt; Compound X &gt; Notifications.</li>
   <li><strong>RECEIVE_BOOT_COMPLETED</strong> — used to reschedule your reminders after the device restarts, so they continue firing at your chosen time.</li>
+  <li><strong>SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM</strong> (Android 12+) — used to deliver your reminders at the exact time you set, rather than a delayed approximate time. You can manage this in your device's Settings &gt; Apps &gt; Compound X &gt; Alarms &amp; reminders.</li>
 </ul>
 <p>These permissions are optional and only relevant if you choose to set up reminders.</p>
 
